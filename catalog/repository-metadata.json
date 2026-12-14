@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-14T17:29:00.285Z",
+  "source": "GitHub REST API",
+  "note": "Metadata is informational and does not change recommendation status.",
+  "repositories": [
+    {
+      "repo": "openai/plugins",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-14T07:12:16Z",
+      "updatedAt": "2026-12-14T16:58:07Z",
+      "openIssuesCount": 70,
+      "license": null,
+      "stars": 8777,
+      "forks": 1160,
+      "htmlUrl": "https://github.com/openai/plugins"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-11T12:34:38Z",
+      "updatedAt": "2026-12-14T17:14:53Z",
+      "openIssuesCount": 218,
+      "license": null,
+      "stars": 35926,
+      "forks": 3153,
+      "htmlUrl": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-14T16:37:47Z",
+      "updatedAt": "2026-12-14T17:28:19Z",
+      "openIssuesCount": 228,
+      "license": "MIT",
+      "stars": 347041,
+      "forks": 29478,
+      "htmlUrl": "https://github.com/mattpocock/skills"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-03T05:46:19Z",
+      "updatedAt": "2026-12-14T17:20:48Z",
+      "openIssuesCount": 124,
+      "license": "MIT",
+      "stars": 124730,
+      "forks": 12999,
+      "htmlUrl": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "repo": "obra/superpowers",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-12-12T00:33:23Z",
+      "updatedAt": "2026-12-14T17:23:56Z",
+      "openIssuesCount": 237,
+      "license": "MIT",
+      "stars": 337739,
+      "forks": 30162,
+      "htmlUrl": "https://github.com/obra/superpowers"
+    },
+    {
+      "repo": "openai/skills",
+      "defaultBranch": "main",
+      "archived": false,
+      "disabled": false,
+      "pushedAt": "2026-10-28T17:31:41Z",
+      "updatedAt": "2026-12-14T17:28:51Z",
+      "openIssuesCount": 305,
+      "license": null,
+      "stars": 29745,
+      "forks": 2168,
+      "htmlUrl": "https://github.com/openai/skills"
+    }
+  ]
+}
